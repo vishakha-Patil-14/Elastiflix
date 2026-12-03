@@ -1,8 +1,8 @@
-# Elastiflix
-
+# 🎬 Elastiflix — Intelligent Movie Discovery & Search Platform
 **Elastiflix** is a demo application built to showcase the capabilities of [Elastic's Search UI](https://github.com/elastic/search-ui) for building rich, modern search experiences. 
 
 ![](./img/elastiflix2-readme.gif)
+
 
 ## Features
 
